@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windy - UI/UX & Front-End Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+
+    <link rel="stylesheet" href="style.css"> 
+    
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar container">
+            <div class="logo">Windy.</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            
+            <!-- 1. Say Hello & Headline -->
+            <div class="intro-greeting">
+                <span class="greeting-text">🎀 Hello, I'm Windy !</span>
+                <h1>Welcomee ~ take a peek at my works (ˆ꒳ˆ)♡</h1>
+            </div>
+
+            <!-- 2. Skill Spoiler -->
+            <div class="skill-spoiler mt-8 max-w-2xl mx-auto">
+                <a href="#about" class="btn btn-primary">Get to Know My Story</a>
+            </div>
+            
+            <!-- 3. Visual Element -->
+<div class="visual-element mt-16 mx-auto text-center">
+    <video autoplay loop muted playsinline 
+        class="rounded-video mx-auto">
+        <source src="video_cutecat.mp4" type="video/mp4"> 
+    </video>
+</div>
+
+<style>
+
+.rounded-video {
+    width: 200px;      
+    height: 200px;      
+    border-radius: 50%; 
+    object-fit: cover;  
+    border: 4px solid pink; 
+}
+</style>
+
+
+            <!-- 4. Contact & Social Links -->
+            <div class="contact-links-area mx-auto mt-20">
+                
+                <!-- A. Social/Portfolio Links -->
+                <div class="portfolio-links text-left">
+                    <h2>Portfolio & Documents</h2>
+                    <a href="CV DESAK WINDY.pdf" target="_blank" class="link-item cv-link">
+                        <i class="fas fa-file-pdf"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/desak-made-windy-puspita-sari-288a53387 " target="_blank" class="link-item linkedin-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/DesakMadeWindyPuspitaSari2415091037" target="_blank" class="link-item github-link">
+                        <i class="fab fa-github"></i> 
+                    </a>
+                </div>
+
+                <!-- B. Contact Info -->
+                <div class="contact-info text-left">
+                    <h2>Contact Me</h2>
+
+                    <p class="mb-4"><i class="fas fa-envelope"></i> Email:<a href="mailto:indypuspitasari2005@gmail.com" target="_blank">   indypuspitasari2005@gmail.com
+                    </a>
+
+                    <p><i class="fab fa-instagram"></i> Instagram: <a href="https://www.instagram.com/desak.windy/" target="_blank">@desak.windy</a></p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="bg-white">
+        <div class="container">
+            <h2 class="text-4xl text-center mb-16">— A Little Bit About Me —</h2>
+
+            <!-- SEGMENT 1: Intro -->
+            <div class="about-intro-grid lily-border">
+                <div class="about-image">
+                    <img src="HOME windy.jpg" alt="Windy Portrait" class="lily-border">
+                </div>
+                <div class="about-text">
+                    <h1>I'm Windy.</h1>
+                    <p>My digital journey kicked off back in high school when I started messing around with front-end stuff. The hype got real once I joined the Information Systems program at Universitas Pendidikan Ganesha.</p>
+                    <p>I realized coding is just the tool, but UI/UX is the real vibe of an app. Since then, I've been all about bridging front-end logic with clean, intuitive designs. My main rule? Precision—making sure every pixel and line of code gives users the best experience.</p>
+                </div>
+            </div>
+
+            <!-- SEGMENT 2: Education -->
+            <div class="education-title mt-20">
+                <h2 class="text-3xl">Education</h2>
+
+            </div>
+            <div class="education-grid">
+                
+                <!-- SMP -->
+                <div class="edu-item">
+                    <img src="smp2 (1).jpg" alt="foto SMP 3 Singaraja">
+                    <div class="edu-detail">
+                        <h3>SMP Negeri 3 Singaraja</h3>
+                        <p class="font-semibold text-sm">2018 - 2021</p>
+                        <p class="text-sm">The starting point of my knowledge adventure.</p>
+                    </div>
+                </div>
+
+                <!-- SMA -->
+                <div class="edu-item">
+                    <img src="sma2 (1).jpg"foto SMA 3 Singaraja">
+                    <div class="edu-detail">
+                        <h3>SMA Negeri 3 Singaraja</h3>
+                        <p class="font-semibold text-sm">2021 - 2024</p>
+                        <p class="text-sm">Started getting the hang of basic design and coding logic.</p>
+                    </div>
+                </div>
+
+                <!-- Kuliah -->
+                <div class="edu-item">
+                    <img src="kuliah.jpg" alt="foto Universitas Pendidikan Ganesha">
+                    <div class="edu-detail">
+                        <h3>Universitas Pendidikan Ganesha</h3>
+                        <p class="font-semibold text-sm">2024 - Now</p>
+                        <p class="text-sm">Currently studying Computer Engineering, majoring in Information Systems.</p>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <!-- SEGMENT 3: Skills & Experience -->
+            <div class="education-title mt-20">
+                <h2 class="text-3xl">Tech & Creative Skills</h2>
+                <p class="text-lg">Where careful coding meets endless creativity.</p>
+            </div>
+            <div class="skills-grid">
+                
+                <!-- Skill 1: Design & Creative Tools -->
+                <div class="skill-card">
+                    <i class="fas fa-palette"></i> 
+                    <p>Canva</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-figma"></i> 
+                    <p>Figma</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-video"></i> 
+                    <p>CapCut</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-film"></i> 
+                    <p>Alight Motion</p>
+                </div>
+
+                <!-- Skill 2: Front-End Tech -->
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i> 
+                    <p>HTML</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i> 
+                    <p>CSS</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js-square"></i> 
+                    <p>JavaScript</p>
+                </div>
+                
+                <!-- Skill 3: Dev Tools & Others -->
+                <div class="skill-card">
+                    <i class="fas fa-code"></i> 
+                    <p>VS Code</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i> 
+                    <p>MySQL</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-file-alt"></i> 
+                    <p>Microsoft Office</p>
+                </div>
+                
+            </div>
+            
+                      <!-- SERTIFIKAT  -->
+            <div class="education-title mt-20">
+                <h2 class="text-3xl">Certification & Training</h2>
+                <p class="text-lg">Investing in myself, one step at a time</p>
+            </div>
+            <div class="projects-grid">
+                
+                <!-- Projekku -->
+                <div class="project-card">
+                    <img src="figmass.png" alt="Proof of Figma Training">
+                    <div class="project-content">
+                        <h3>Basic Figma Training</h3>
+                        <div class="tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Design</span>
+                            <span class="tag">2025</span>
+                        </div>
+                        <p class="description">Completed a basic Figma training and built wireframes for a project</p>
+                        <div class="project-links">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SERTIFIKAT -->
+                <div class="project-card">
+                    <img src="javass.png" alt="Certificate in Getting Started with Java Programming">
+                    <div class="project-content">
+                        <h3>Basic Java Programming Course</h3>
+                        <div class="tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Programming</span>
+                            <span class="tag">2025</span>
+                        </div>
+                        <p class="description">Successfully completed an online course on basic logic, DOM manipulation, and asynchronous Java programming on the Dicoding website.</p>
+                        <div class="project-links">
+
+                            <a href="sertifikat_course_60_5268497_011025074754.pdf" target="_blank">
+                        <i class="fas fa-download"></i> Open Document
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- PENGALAMAN ORGANISASI -->
+            <div class="education-title mt-20">
+                <h2 class="text-3xl">Organizational Experience</h2>
+                <p class="text-lg">Team Collab & Contribution.</p>
+            </div>
+            <div class="skills-grid">
+                
+                <!-- PENGALAMAN 1 -->
+                <div class="skill-card lily-border">
+                    <i class="fas fa-users"></i>
+                    <p>Part of the Journalism Squad, SMA Negeri 3 Singaraja (2024)</p>
+                </div>
+                
+                <!-- PENGALAMAN 2 -->
+                <div class="skill-card lily-border">
+                    <i class="fas fa-pencil-alt"></i>
+                    <p>Secretary of Department 1, BEM FTK Undiksha (2025)</p>
+                </div>
+                
+                <!-- PENGALAMAN 3 -->
+                <div class="skill-card lily-border">
+                    <i class="fas fa-chart-line"></i>
+                    <p>Volunteer work: Mentoring and sharing knowledge with children at orphanages</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="bg-gray-50">
+        <div class="container">
+            <h2 class="text-4xl text-center mb-4">— My Creative & Technical Works —</h2>
+            <p class="text-center text-lg mb-16">Projects that flex my attention to detail in coding & design</p>
+
+            <div class="projects-grid">
+                
+                <!-- Project 1: Wireframe -->
+                <div class="project-card">
+                    <img src="G1.png" alt="Proyek Wireframe Design">
+                    <div class="project-content">
+                        <h3><i class="fas fa-pencil-ruler"></i> Wireframe Design</h3>
+                        <div class="tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">Detail Oriented</span>
+                        </div>
+                        <p class="description">Mapped out the core structure & user flow for a service app, ensuring smooth, intuitive interactions before diving into visuals. A study in usability & user-first design all crafted together with my beloved teammates.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/DesakMadeWindyPuspitaSari2415091037" target="_blank"><i class="fab fa-github"></i> View the Github Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: AI Bot  -->
+                <div class="project-card">
+                    <img src="aibot.png" alt="Proyek AI Bot">
+                    <div class="project-content">
+                        <h3><i class="fas fa-robot"></i> Simple AI Chatbot Development</h3>
+                        <div class="tags">
+                            <span class="tag">Basic AI/ML</span>
+                            <span class="tag">Basic Data</span>
+                            <span class="tag">Python</span>
+                        </div>
+                        <p class="description">An academic project building a simple chatbot using basic AI logic. Focused on basic natural language processing and smart, contextual responses. This project shows my ability to learn and implement complex tech concepts.
+                        </p>
+                        <div class="project-links">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: OS -->
+                <div class="project-card">
+                    <img src="tech.jpg" alt="Proyek OS Simulation">
+                    <div class="project-content">
+                        <h3><i class="fas fa-microchip"></i> Basic Operating System Simulation</h3>
+                        <div class="tags">
+                            <span class="tag">OS/System</span>
+                            <span class="tag">Data Structure</span>
+                        </div>
+                        <p class="description">This project simulates core Operating System functions, like creating a user-friendly OS for all ages something I even made for kids' education. It shows my grasp of basic computing architecture and proves I can apply algorithms cleanly and in an organized way.
+                        </p>
+                        <div class="project-links">
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Java -->
+                <div class="project-card">
+                    <img src="vsjava.png" alt="Proyek Java">
+                    <div class="project-content">
+                        <h3><i class="fab fa-java"></i> Learning Programming Languages (JAVA)
+</h3>
+                        <div class="tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">OOP</span>
+                            <span class="tag">Current Project</span>
+                        </div>
+                        <p class="description">Ongoing this semester, building a data management app using Java, applying OOP for clean, structured solutions. Shows my dedication to mastering programming beyond just front-end.
+                        </p>
+                        <div class="project-links">
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="text-4xl text-center mb-4">— Let's Connect —</h2>
+            <p class="text-center text-lg mb-12">Ready to collab on projects with you and bring some creative vibes..</p>
+            
+            <div class="contact-content">
+                <form class="contact-form">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Drop your full name here">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="What awesome stuff can we build together?"></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class=></i> send a message 🎀
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="text-center py-6" style="background-color: var(--color-pink-soft); color: var(--color-white);">
+        <p>Created by <i class="fas fa-heart"></i> &amp; Windy. &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
